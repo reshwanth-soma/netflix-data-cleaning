@@ -1,0 +1,34 @@
+Data Cleaning Summary - Netflix Titles Dataset
+
+Original file: working_netflix_titles.xlsx
+Cleaned file: cleaned_netflix_titles_with_formulas.xlsx
+
+Rows before cleaning: 8807
+Rows after cleaning: 8807
+Columns before cleaning: 12
+Columns after cleaning: 16
+
+Steps Performed:
+1. Removed exact duplicates (result: 0 duplicates found).
+2. Trimmed whitespace and normalized text across all string columns.
+3. Filled missing values:
+   - director: 'Unknown' (29.9% missing originally)
+   - cast: 'Unknown' (9.4% missing originally)
+   - country: 'Unknown' (9.4% missing originally)
+   - rating: 'Not Rated' (0.05% missing originally)
+4. Parsed 'date_added' into a standard date column.
+   - Created standardized date format column: dd-mm-yyyy.
+5. Split 'duration' into two columns:
+   - duration_num (numeric part)
+   - duration_unit (unit part e.g., 'min', 'Season', 'Seasons')
+6. Ensured 'release_year' is numeric.
+7. Added helper columns like cast_count (number of actors listed).
+8. Added a Helper_Formulas sheet with Excel formulas for replication.
+
+Key Notes:
+- No rows were dropped due to duplicates or errors.
+- 10 rows had invalid/unparsed date_added values.
+- The dataset is now consistent and ready for analysis.
+- All changes are documented and reproducible via formulas in Helper_Formulas sheet.
+
+End of summary.
